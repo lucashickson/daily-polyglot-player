@@ -1,0 +1,17 @@
+{
+  "episodes": [
+    {
+      "id": "2026-12-09_zh",
+      "date": "2026-12-09",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "Half an hour of running, or another hour of sitting?",
+      "format": "Opinion Piece",
+      "register": "",
+      "durationSec": 289.0,
+      "segmentCount": 107,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-09/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-09/zh/episode.json"
+    }
+  ]
+}
