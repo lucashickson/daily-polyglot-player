@@ -74,9 +74,43 @@
   .item { padding: 11px 13px; border-radius: 10px; background: #18181a;
           cursor: pointer; font-size: 0.92rem; color: #aaa; }
   .item.active { background: #1e3a5f; color: #fff; }
+  .mode-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+  .mode-btn { background: #1d1d1f; color: #bbb; border: 1px solid #333; border-radius: 12px;
+              padding: 9px 10px; font-size: 0.92rem; font-weight: 700; cursor: pointer; }
+  .mode-btn.active { background: #1e3a5f; border-color: #60a5fa; color: #fff; }
+  .ep-panel[hidden], .drills-panel[hidden] { display: none; }
+  .ep-header { font-size: 0.86rem; color: #93c5fd; text-align: center; margin-bottom: 10px; font-weight: 600; }
+  .ep-bar { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+  .ep-bar select { background: #1d1d1f; color: #fff; border: 1px solid #3a3a3d; border-radius: 10px; padding: 7px 10px; font-size: 0.9rem; }
+  .ep-quick-btn { background: #26262a; color: #ddd; border: 1px solid #444; border-radius: 10px; padding: 7px 10px; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+  .ep-quick-btn.active { background: #1e3a5f; border-color: #60a5fa; color: #fff; }
+  .ep-lang-tabs { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; margin-bottom: 12px; }
+  .ep-controls-row { display: flex; gap: 8px; margin-bottom: 10px; }
+  .ep-controls-row .play-btn { margin-bottom: 0; }
+  .ep-skip-btn { background: #26262a; color: #e5e7eb; border: 1px solid #444; border-radius: 12px; padding: 0 14px; font-size: 0.9rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+  .ep-transcript { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .ep-line { padding: 10px 12px; border-radius: 10px; background: #18181a; border: 1px solid transparent; cursor: pointer; }
+  .ep-line.active { background: #1e3a5f; border-color: #60a5fa; }
+  .ep-line-spk { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #93c5fd; margin-bottom: 2px; }
+  .ep-line-tgt { font-size: 1.05rem; line-height: 1.4; color: #f3f3f3; font-weight: 500; }
+  .ep-line.zh-line .ep-line-tgt { font-size: 1.45rem; }
+  .ep-line-py { font-size: 0.86rem; color: #a1a1aa; margin-top: 2px; }
+  .ep-line-en { font-size: 0.88rem; color: #cbd5e1; margin-top: 3px; }
+  .ep-line-note { font-size: 0.8rem; color: #93c5fd; margin-top: 3px; font-style: italic; }
+  .ep-hide-all .ep-transcript { display: none; }
+  .ep-hide-tgt .ep-line-tgt { display: none; }
+  .ep-hide-py .ep-line-py { display: none; }
+  .ep-hide-en .ep-line-en, .ep-hide-en .ep-line-note { display: none; }
+  .ep-empty { text-align: center; color: #8e8e93; padding: 24px 12px; font-size: 0.92rem; }
 </style>
 </head>
 <body>
+  <div class="mode-switch">
+    <button id="modeDrillsBtn" class="mode-btn active" type="button">Polyglot Drills</button>
+    <button id="modeEpisodesBtn" class="mode-btn" type="button">Daily Episodes</button>
+  </div>
+
+  <div id="drillsPanel" class="drills-panel">
   <div id="headerMeta" class="meta">2026-12-09 · Day 13 (Cycle 1) · 5 new + 10 review polyglot (EN → FR → MX → EL → ZH) + 100 ZH verbs (EN → ZH)</div>
 
   <div class="day-bar">
@@ -148,6 +182,43 @@
   </div>
 
   <div id="list" class="list"></div>
+  </div>
+
+  <div id="episodesPanel" class="ep-panel" hidden>
+    <div id="epStatus" class="ep-header">Loading daily episodes…</div>
+    <div class="ep-bar">
+      <select id="epDateSelect" aria-label="Select episode date"></select>
+      <button id="epYesterdayBtn" class="ep-quick-btn" type="button">Yesterday</button>
+      <button id="epTodayBtn" class="ep-quick-btn" type="button">Today</button>
+      <button id="epPlayAllBtn" class="ep-quick-btn" type="button">▶ Play All</button>
+    </div>
+    <div id="epLangTabs" class="ep-lang-tabs"></div>
+    <div class="card">
+      <div id="epNowTitle" class="counter">Select an episode to listen</div>
+      <div class="ep-controls-row">
+        <button id="epBack10Btn" class="ep-skip-btn" type="button">-10s</button>
+        <button id="epPlayBtn" class="play-btn" type="button">▶ Play Episode</button>
+        <button id="epFwd10Btn" class="ep-skip-btn" type="button">+10s</button>
+      </div>
+      <audio id="epAudio" controls preload="auto"></audio>
+      <div class="controls" style="margin-bottom:0;">
+        <label>Speed:
+          <select id="epSpeed">
+            <option value="0.85">0.85x</option>
+            <option value="1">1.0x</option>
+            <option value="1.15" selected>1.15x</option>
+            <option value="1.25">1.25x</option>
+            <option value="1.35">1.35x</option>
+          </select>
+        </label>
+        <label><input type="checkbox" id="epHideAll"> Hide transcript</label>
+        <label><input type="checkbox" id="epShowTgt" checked> Target</label>
+        <label id="epShowPyLabel"><input type="checkbox" id="epShowPy" checked> Pinyin</label>
+        <label><input type="checkbox" id="epShowEn"> English</label>
+      </div>
+    </div>
+    <div id="epTranscript" class="ep-transcript"></div>
+  </div>
 
 <script>
   const DEFAULT_DAY_ID = "2026-12-09";
@@ -1471,6 +1542,295 @@
   // Always default to the current day on load
   const defaultDayIdx = days.findIndex(d => d.id === DEFAULT_DAY_ID);
   selectDay(defaultDayIdx >= 0 ? defaultDayIdx : 0, true);
+
+  // =========================================================================
+  // DAILY EPISODES TAB (Stitched Euro C1 + Mandarin Continuous Audio)
+  // =========================================================================
+  const EPISODES_INDEX_URL = "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/index.json";
+  const EP_SPEED_KEY = "polyglotEpisodeSpeed";
+  const modeDrillsBtn = document.getElementById("modeDrillsBtn");
+  const modeEpisodesBtn = document.getElementById("modeEpisodesBtn");
+  const drillsPanel = document.getElementById("drillsPanel");
+  const episodesPanel = document.getElementById("episodesPanel");
+  const epStatus = document.getElementById("epStatus");
+  const epDateSelect = document.getElementById("epDateSelect");
+  const epYesterdayBtn = document.getElementById("epYesterdayBtn");
+  const epTodayBtn = document.getElementById("epTodayBtn");
+  const epPlayAllBtn = document.getElementById("epPlayAllBtn");
+  const epLangTabs = document.getElementById("epLangTabs");
+  const epNowTitle = document.getElementById("epNowTitle");
+  const epPlayBtn = document.getElementById("epPlayBtn");
+  const epBack10Btn = document.getElementById("epBack10Btn");
+  const epFwd10Btn = document.getElementById("epFwd10Btn");
+  const epAudio = document.getElementById("epAudio");
+  const epSpeed = document.getElementById("epSpeed");
+  const epHideAll = document.getElementById("epHideAll");
+  const epShowTgt = document.getElementById("epShowTgt");
+  const epShowPy = document.getElementById("epShowPy");
+  const epShowPyLabel = document.getElementById("epShowPyLabel");
+  const epShowEn = document.getElementById("epShowEn");
+  const epTranscript = document.getElementById("epTranscript");
+
+  let epLoaded = false;
+  let epCatalog = [];
+  let epDates = [];
+  let epActiveDate = "";
+  let epActiveLang = "";
+  let epPlayAllQueue = false;
+  let epSegments = [];
+  let epLineEls = [];
+  let epLastSegIdx = -1;
+
+  const savedEpSpeed = localStorage.getItem(EP_SPEED_KEY);
+  if (savedEpSpeed && Array.from(epSpeed.options).some(o => o.value === savedEpSpeed)) {
+    epSpeed.value = savedEpSpeed;
+  }
+
+  function applyEpTranscriptFlags() {
+    episodesPanel.classList.toggle("ep-hide-all", epHideAll.checked);
+    episodesPanel.classList.toggle("ep-hide-tgt", !epShowTgt.checked);
+    episodesPanel.classList.toggle("ep-hide-py", !epShowPy.checked);
+    episodesPanel.classList.toggle("ep-hide-en", !epShowEn.checked);
+  }
+  applyEpTranscriptFlags();
+
+  function fmtDur(sec) {
+    const s = Math.max(0, Math.round(sec || 0));
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return `${m}:${r < 10 ? "0" : ""}${r}`;
+  }
+
+  function switchAppMode(mode) {
+    const showEp = mode === "episodes";
+    drillsPanel.hidden = showEp;
+    episodesPanel.hidden = !showEp;
+    modeDrillsBtn.classList.toggle("active", !showEp);
+    modeEpisodesBtn.classList.toggle("active", showEp);
+    if (showEp) {
+      pausePlayback();
+      if (!epLoaded) loadEpisodesIndex();
+    } else {
+      epAudio.pause();
+    }
+  }
+
+  modeDrillsBtn.onclick = () => switchAppMode("drills");
+  modeEpisodesBtn.onclick = () => switchAppMode("episodes");
+
+  async function loadEpisodesIndex() {
+    epStatus.textContent = "Loading daily episodes…";
+    try {
+      const resp = await fetch(EPISODES_INDEX_URL + "?v=" + Date.now(), { cache: "no-store" });
+      if (!resp.ok) throw new Error("HTTP " + resp.status);
+      const data = await resp.json();
+      epCatalog = Array.isArray(data.episodes) ? data.episodes : [];
+      epLoaded = true;
+      if (!epCatalog.length) {
+        epStatus.textContent = "No stitched episodes published yet — they will appear automatically after the next 2:15 AM sync.";
+        epTranscript.innerHTML = '<div class="ep-empty">Run the daily pipeline to generate your first continuous episodes.</div>';
+        return;
+      }
+      epDates = Array.from(new Set(epCatalog.map(e => e.date))).sort().reverse();
+      epDateSelect.innerHTML = "";
+      epDates.forEach((d, idx) => {
+        const opt = document.createElement("option");
+        opt.value = d;
+        opt.textContent = idx === 0 ? `${d} (Latest)` : (idx === 1 ? `${d} (Yesterday)` : d);
+        epDateSelect.appendChild(opt);
+      });
+      // Default to Yesterday (index 1) for Fluency Development re-listening if available; else Latest (index 0)
+      const defaultEpDate = epDates.length > 1 ? epDates[1] : epDates[0];
+      selectEpisodeDate(defaultEpDate);
+    } catch (err) {
+      epStatus.textContent = "Daily episodes will appear here after the next 2:15 AM sync.";
+      epTranscript.innerHTML = '<div class="ep-empty">No episode catalog found yet.</div>';
+    }
+  }
+
+  function getEpisodesForDate(d) {
+    const order = { fr: 0, es: 1, el: 2, zh: 3 };
+    return epCatalog.filter(e => e.date === d).sort((a, b) => (order[a.lang] ?? 9) - (order[b.lang] ?? 9));
+  }
+
+  function selectEpisodeDate(d) {
+    epActiveDate = d;
+    epDateSelect.value = d;
+    epTodayBtn.classList.toggle("active", epDates[0] === d);
+    epYesterdayBtn.classList.toggle("active", epDates[1] === d);
+    epYesterdayBtn.hidden = epDates.length < 2;
+    const eps = getEpisodesForDate(d);
+    epStatus.textContent = `${d} · ${eps.length} episode(s) · ${fmtDur(eps.reduce((a, e) => a + (e.durationSec || 0), 0))} total`;
+    epLangTabs.innerHTML = "";
+    eps.forEach(ep => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "tab" + (ep.lang === epActiveLang ? " active" : "");
+      const badge = (ep.lang === "es" ? "MX" : ep.lang.toUpperCase());
+      btn.innerHTML = `${badge} · ${fmtDur(ep.durationSec)}<span>${ep.format || ""}</span>`;
+      btn.onclick = () => { epPlayAllQueue = false; epPlayAllBtn.classList.remove("active"); loadEpisode(ep, false); };
+      epLangTabs.appendChild(btn);
+    });
+    const nextEp = eps.find(e => e.lang === epActiveLang) || eps[0];
+    if (nextEp) loadEpisode(nextEp, false);
+  }
+
+  async function loadEpisode(ep, autoPlay) {
+    epActiveLang = ep.lang;
+    Array.from(epLangTabs.children).forEach((btn, idx) => {
+      const eps = getEpisodesForDate(epActiveDate);
+      btn.classList.toggle("active", eps[idx] && eps[idx].lang === ep.lang);
+    });
+    epShowPyLabel.hidden = ep.lang !== "zh";
+    epNowTitle.textContent = `${ep.langName || ep.lang.toUpperCase()} · ${ep.title} (${fmtDur(ep.durationSec)})`;
+    epAudio.pause();
+    epAudio.src = ep.audioUrl + "?v=" + Date.now();
+    epAudio.load();
+    epAudio.playbackRate = parseFloat(epSpeed.value) || 1.15;
+    epPlayBtn.textContent = "▶ Play Episode";
+    epPlayBtn.classList.remove("playing");
+    epSegments = [];
+    epLineEls = [];
+    epLastSegIdx = -1;
+    epTranscript.innerHTML = '<div class="ep-empty">Loading transcript…</div>';
+
+    if ("mediaSession" in navigator) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: ep.title,
+          artist: `${ep.langName || ep.lang.toUpperCase()} · ${ep.date}`,
+          album: "Daily Episodes",
+        });
+      } catch (_) {}
+    }
+
+    try {
+      const resp = await fetch(ep.jsonUrl + "?v=" + Date.now(), { cache: "no-store" });
+      if (resp.ok) {
+        const full = await resp.json();
+        epSegments = Array.isArray(full.segments) ? full.segments : [];
+        renderEpTranscript(ep.lang);
+      }
+    } catch (_) {
+      epTranscript.innerHTML = "";
+    }
+    if (autoPlay) {
+      epAudio.playbackRate = parseFloat(epSpeed.value) || 1.15;
+      epAudio.play().catch(() => {});
+    }
+  }
+
+  function renderEpTranscript(lang) {
+    epTranscript.innerHTML = "";
+    epLineEls = epSegments.map((seg, idx) => {
+      const div = document.createElement("div");
+      div.className = "ep-line" + (lang === "zh" ? " zh-line" : "");
+      if (seg.speaker) {
+        const sp = document.createElement("div");
+        sp.className = "ep-line-spk";
+        sp.textContent = seg.speaker;
+        div.appendChild(sp);
+      }
+      const tgt = document.createElement("div");
+      tgt.className = "ep-line-tgt";
+      tgt.textContent = seg.target || "";
+      div.appendChild(tgt);
+      if (seg.pinyin) {
+        const py = document.createElement("div");
+        py.className = "ep-line-py";
+        py.textContent = seg.pinyin;
+        div.appendChild(py);
+      }
+      if (seg.english) {
+        const en = document.createElement("div");
+        en.className = "ep-line-en";
+        en.textContent = seg.english;
+        div.appendChild(en);
+      }
+      if (seg.note) {
+        const nt = document.createElement("div");
+        nt.className = "ep-line-note";
+        nt.textContent = seg.note;
+        div.appendChild(nt);
+      }
+      div.onclick = () => {
+        epAudio.currentTime = Math.max(0, seg.start || 0);
+        epAudio.playbackRate = parseFloat(epSpeed.value) || 1.15;
+        epAudio.play().catch(() => {});
+      };
+      epTranscript.appendChild(div);
+      return div;
+    });
+  }
+
+  function updateEpHighlight() {
+    if (!epSegments.length || episodesPanel.hidden) return;
+    const t = epAudio.currentTime;
+    let found = -1;
+    for (let i = epSegments.length - 1; i >= 0; i--) {
+      if (t >= epSegments[i].start - 0.05) { found = i; break; }
+    }
+    if (found !== epLastSegIdx) {
+      if (epLastSegIdx >= 0 && epLineEls[epLastSegIdx]) epLineEls[epLastSegIdx].classList.remove("active");
+      if (found >= 0 && epLineEls[found]) {
+        epLineEls[found].classList.add("active");
+        if (!epHideAll.checked && !epAudio.paused) {
+          epLineEls[found].scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      }
+      epLastSegIdx = found;
+    }
+  }
+
+  epDateSelect.onchange = () => selectEpisodeDate(epDateSelect.value);
+  epYesterdayBtn.onclick = () => { if (epDates[1]) selectEpisodeDate(epDates[1]); };
+  epTodayBtn.onclick = () => { if (epDates[0]) selectEpisodeDate(epDates[0]); };
+  epPlayAllBtn.onclick = () => {
+    const eps = getEpisodesForDate(epActiveDate);
+    if (!eps.length) return;
+    epPlayAllQueue = true;
+    epPlayAllBtn.classList.add("active");
+    loadEpisode(eps[0], true);
+  };
+  epPlayBtn.onclick = () => {
+    if (epAudio.paused) {
+      epAudio.playbackRate = parseFloat(epSpeed.value) || 1.15;
+      epAudio.play().catch(() => {});
+    } else {
+      epAudio.pause();
+    }
+  };
+  epBack10Btn.onclick = () => { epAudio.currentTime = Math.max(0, epAudio.currentTime - 10); };
+  epFwd10Btn.onclick = () => { epAudio.currentTime = Math.min(epAudio.duration || epAudio.currentTime + 10, epAudio.currentTime + 10); };
+  epSpeed.onchange = () => {
+    localStorage.setItem(EP_SPEED_KEY, epSpeed.value);
+    epAudio.playbackRate = parseFloat(epSpeed.value) || 1.15;
+  };
+  epHideAll.onchange = applyEpTranscriptFlags;
+  epShowTgt.onchange = applyEpTranscriptFlags;
+  epShowPy.onchange = applyEpTranscriptFlags;
+  epShowEn.onchange = applyEpTranscriptFlags;
+  epAudio.addEventListener("play", () => {
+    epAudio.playbackRate = parseFloat(epSpeed.value) || 1.15;
+    epPlayBtn.textContent = "⏸ Pause Episode";
+    epPlayBtn.classList.add("playing");
+  });
+  epAudio.addEventListener("pause", () => {
+    epPlayBtn.textContent = "▶ Play Episode";
+    epPlayBtn.classList.remove("playing");
+  });
+  epAudio.addEventListener("timeupdate", updateEpHighlight);
+  epAudio.addEventListener("ended", () => {
+    if (!epPlayAllQueue) return;
+    const eps = getEpisodesForDate(epActiveDate);
+    const curIdx = eps.findIndex(e => e.lang === epActiveLang);
+    if (curIdx >= 0 && curIdx + 1 < eps.length) {
+      loadEpisode(eps[curIdx + 1], true);
+    } else {
+      epPlayAllQueue = false;
+      epPlayAllBtn.classList.remove("active");
+    }
+  });
 </script>
 </body>
 </html>
