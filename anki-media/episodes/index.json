@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-10_fr",
+      "date": "2026-12-10",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Affordable Housing Starts With Permit Reform",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 325.4,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-10/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-10/fr/episode.json"
+    },
+    {
+      "id": "2026-12-10_es",
+      "date": "2026-12-10",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "After the Credits Roll",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 302.4,
+      "segmentCount": 45,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-10/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-10/es/episode.json"
+    },
+    {
+      "id": "2026-12-10_el",
+      "date": "2026-12-10",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "I Rang Myself Up. Tip Who?",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 290.5,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-10/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-10/el/episode.json"
+    },
+    {
+      "id": "2026-12-10_zh",
+      "date": "2026-12-10",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "He takes the earliest long-distance bus to an old walled town in the south.",
+      "format": "Short Story",
+      "register": "",
+      "durationSec": 307.8,
+      "segmentCount": 119,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-10/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-10/zh/episode.json"
+    },
+    {
       "id": "2026-12-09_zh",
       "date": "2026-12-09",
       "lang": "zh",
