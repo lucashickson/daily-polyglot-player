@@ -40,6 +40,19 @@
       "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/el/episode.json"
     },
     {
+      "id": "2026-12-11_zh",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "A mother and her child talk at home about cooking.",
+      "format": "Casual Dialogue",
+      "register": "",
+      "durationSec": 327.4,
+      "segmentCount": 128,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/zh/episode.json"
+    },
+    {
       "id": "2026-12-10_fr",
       "date": "2026-12-10",
       "lang": "fr",
