@@ -1,6 +1,45 @@
 {
   "episodes": [
     {
+      "id": "2026-12-11_fr",
+      "date": "2026-12-11",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Stranded at Charles de Gaulle",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 336.8,
+      "segmentCount": 49,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/fr/episode.json"
+    },
+    {
+      "id": "2026-12-11_es",
+      "date": "2026-12-11",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "The Quiet Rebellion of Fixing Things",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 319.6,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/es/episode.json"
+    },
+    {
+      "id": "2026-12-11_el",
+      "date": "2026-12-11",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Coffee After the Shake-Up",
+      "format": "dialogue",
+      "register": "informal",
+      "durationSec": 362.8,
+      "segmentCount": 51,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/el/episode.json"
+    },
+    {
       "id": "2026-12-10_fr",
       "date": "2026-12-10",
       "lang": "fr",
