@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-12_fr",
+      "date": "2026-12-12",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Let AI Help, Not Decide",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 157.1,
+      "segmentCount": 23,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-12/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-12/fr/episode.json"
+    },
+    {
+      "id": "2026-12-12_es",
+      "date": "2026-12-12",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "The Home Espresso Rabbit Hole",
+      "format": "dialogue",
+      "register": "informal",
+      "durationSec": 161.8,
+      "segmentCount": 26,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-12/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-12/es/episode.json"
+    },
+    {
+      "id": "2026-12-12_el",
+      "date": "2026-12-12",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Precision Medicine Must Not Deepen Inequality",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 219.3,
+      "segmentCount": 23,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-12/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-12/el/episode.json"
+    },
+    {
+      "id": "2026-12-12_zh",
+      "date": "2026-12-12",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "Breakfast or a pill: which one is actually more useful?",
+      "format": "Opinion Piece",
+      "register": "",
+      "durationSec": 298.5,
+      "segmentCount": 111,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-12/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-12/zh/episode.json"
+    },
+    {
       "id": "2026-12-11_fr",
       "date": "2026-12-11",
       "lang": "fr",
