@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-14_fr",
+      "date": "2026-12-14",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Put Literary Translators on the Cover",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 301.7,
+      "segmentCount": 42,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-14/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-14/fr/episode.json"
+    },
+    {
+      "id": "2026-12-14_es",
+      "date": "2026-12-14",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "Beyond the Denial Letter",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 378.6,
+      "segmentCount": 51,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-14/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-14/es/episode.json"
+    },
+    {
+      "id": "2026-12-14_el",
+      "date": "2026-12-14",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Three Trips for One Loose Shelf",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 280.9,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-14/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-14/el/episode.json"
+    },
+    {
+      "id": "2026-12-14_zh",
+      "date": "2026-12-14",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "At noon, Mr. Wang and the waiter talk about noodles.",
+      "format": "Casual Dialogue",
+      "register": "",
+      "durationSec": 640.0,
+      "segmentCount": 250,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-14/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-14/zh/episode.json"
+    },
+    {
       "id": "2026-12-13_fr",
       "date": "2026-12-13",
       "lang": "fr",
