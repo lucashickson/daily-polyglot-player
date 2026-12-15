@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-15_fr",
+      "date": "2026-12-15",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Who Gets the Avenue?",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 338.4,
+      "segmentCount": 51,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-15/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-15/fr/episode.json"
+    },
+    {
+      "id": "2026-12-15_es",
+      "date": "2026-12-15",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "I Quit Bragging About My Calendar",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 320.8,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-15/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-15/es/episode.json"
+    },
+    {
+      "id": "2026-12-15_el",
+      "date": "2026-12-15",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Ferry Strike Scrambles Island Plans",
+      "format": "dialogue",
+      "register": "informal",
+      "durationSec": 316.2,
+      "segmentCount": 47,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-15/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-15/el/episode.json"
+    },
+    {
+      "id": "2026-12-15_zh",
+      "date": "2026-12-15",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "Heading out on errands: drive, or take the bus?",
+      "format": "Opinion Piece",
+      "register": "",
+      "durationSec": 582.1,
+      "segmentCount": 222,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-15/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-15/zh/episode.json"
+    },
+    {
       "id": "2026-12-14_fr",
       "date": "2026-12-14",
       "lang": "fr",
