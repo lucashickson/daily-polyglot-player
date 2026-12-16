@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-16_fr",
+      "date": "2026-12-16",
+      "lang": "fr",
+      "langName": "French",
+      "title": "When Good Decaf Stopped Being a Joke",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 256.3,
+      "segmentCount": 42,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-16/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-16/fr/episode.json"
+    },
+    {
+      "id": "2026-12-16_es",
+      "date": "2026-12-16",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "One More Video",
+      "format": "dialogue",
+      "register": "informal",
+      "durationSec": 306.4,
+      "segmentCount": 49,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-16/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-16/es/episode.json"
+    },
+    {
+      "id": "2026-12-16_el",
+      "date": "2026-12-16",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Verification Is the AI Era’s Bottleneck",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 387.4,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-16/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-16/el/episode.json"
+    },
+    {
+      "id": "2026-12-16_zh",
+      "date": "2026-12-16",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "A summer afternoon: a student rides his bike to the riverside.",
+      "format": "Short Story",
+      "register": "",
+      "durationSec": 284.2,
+      "segmentCount": 130,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-16/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-16/zh/episode.json"
+    },
+    {
       "id": "2026-12-15_fr",
       "date": "2026-12-15",
       "lang": "fr",
