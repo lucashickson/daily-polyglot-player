@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-17_fr",
+      "date": "2026-12-17",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Flashcards or One More Chapter",
+      "format": "dialogue",
+      "register": "informal",
+      "durationSec": 289.5,
+      "segmentCount": 49,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-17/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-17/fr/episode.json"
+    },
+    {
+      "id": "2026-12-17_es",
+      "date": "2026-12-17",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "Financial Literacy Cannot Fix Fine Print",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 377.9,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-17/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-17/es/episode.json"
+    },
+    {
+      "id": "2026-12-17_el",
+      "date": "2026-12-17",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Room for Harder Questions",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 357.2,
+      "segmentCount": 47,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-17/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-17/el/episode.json"
+    },
+    {
+      "id": "2026-12-17_zh",
+      "date": "2026-12-17",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "Evening class has just ended, and two people are talking about speaking practice at school.",
+      "format": "Casual Dialogue",
+      "register": "",
+      "durationSec": 312.6,
+      "segmentCount": 141,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-17/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-17/zh/episode.json"
+    },
+    {
       "id": "2026-12-16_fr",
       "date": "2026-12-16",
       "lang": "fr",
