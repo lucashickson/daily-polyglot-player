@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-18_fr",
+      "date": "2026-12-18",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Canceling Should Be as Easy as Joining",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 302.7,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/fr/episode.json"
+    },
+    {
+      "id": "2026-12-18_es",
+      "date": "2026-12-18",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "Before the Paint Dries",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 323.2,
+      "segmentCount": 49,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/es/episode.json"
+    },
+    {
+      "id": "2026-12-18_el",
+      "date": "2026-12-18",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "In Defense of Page-Turners",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 305.8,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/el/episode.json"
+    },
+    {
+      "id": "2026-12-18_zh",
+      "date": "2026-12-18",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "A little movement every day, or one exhausting weekend session?",
+      "format": "Opinion Piece",
+      "register": "",
+      "durationSec": 312.6,
+      "segmentCount": 119,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/zh/episode.json"
+    },
+    {
       "id": "2026-12-17_fr",
       "date": "2026-12-17",
       "lang": "fr",
