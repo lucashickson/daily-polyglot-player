@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-19_fr",
+      "date": "2026-12-19",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Revising the Triage Protocol",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 174.6,
+      "segmentCount": 25,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/fr/episode.json"
+    },
+    {
+      "id": "2026-12-19_es",
+      "date": "2026-12-19",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "Let AI Help, Not Decide",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 194.5,
+      "segmentCount": 23,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/es/episode.json"
+    },
+    {
+      "id": "2026-12-19_el",
+      "date": "2026-12-19",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Down the Espresso Rabbit Hole",
+      "format": "dialogue",
+      "register": "informal",
+      "durationSec": 186.2,
+      "segmentCount": 26,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/el/episode.json"
+    },
+    {
+      "id": "2026-12-19_zh",
+      "date": "2026-12-19",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "On a weekend morning, Father was cooking at home.",
+      "format": "Short Story",
+      "register": "",
+      "durationSec": 297.7,
+      "segmentCount": 115,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/zh/episode.json"
+    },
+    {
       "id": "2026-12-18_fr",
       "date": "2026-12-18",
       "lang": "fr",
