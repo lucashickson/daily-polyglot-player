@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-21_fr",
+      "date": "2026-12-21",
+      "lang": "fr",
+      "langName": "French",
+      "title": "When Something Looks Off",
+      "format": "dialogue",
+      "register": "informal",
+      "durationSec": 285.3,
+      "segmentCount": 49,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-21/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-21/fr/episode.json"
+    },
+    {
+      "id": "2026-12-21_es",
+      "date": "2026-12-21",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "Prior Authorization Is Rationing by Friction",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 384.4,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-21/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-21/es/episode.json"
+    },
+    {
+      "id": "2026-12-21_el",
+      "date": "2026-12-21",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "A Review Without Blame",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 395.1,
+      "segmentCount": 49,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-21/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-21/el/episode.json"
+    },
+    {
+      "id": "2026-12-21_zh",
+      "date": "2026-12-21",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "Make dinner yourself, or buy takeout?",
+      "format": "Opinion Piece",
+      "register": "",
+      "durationSec": 301.8,
+      "segmentCount": 116,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-21/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-21/zh/episode.json"
+    },
+    {
       "id": "2026-12-20_fr",
       "date": "2026-12-20",
       "lang": "fr",
