@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-22_fr",
+      "date": "2026-12-22",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Bring Teaching Rounds Back to the Bedside",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 335.7,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-22/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-22/fr/episode.json"
+    },
+    {
+      "id": "2026-12-22_es",
+      "date": "2026-12-22",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "Before We Sign the Note",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 354.4,
+      "segmentCount": 49,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-22/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-22/es/episode.json"
+    },
+    {
+      "id": "2026-12-22_el",
+      "date": "2026-12-22",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Five Minutes Beat Any Inhaler Lecture",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 316.5,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-22/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-22/el/episode.json"
+    },
+    {
+      "id": "2026-12-22_zh",
+      "date": "2026-12-22",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "She sells soup at the market, and her dog sleeps beside the well water.",
+      "format": "Short Story",
+      "register": "",
+      "durationSec": 291.6,
+      "segmentCount": 111,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-22/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-22/zh/episode.json"
+    },
+    {
       "id": "2026-12-21_fr",
       "date": "2026-12-21",
       "lang": "fr",
