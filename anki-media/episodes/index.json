@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-23_fr",
+      "date": "2026-12-23",
+      "lang": "fr",
+      "langName": "French",
+      "title": "What the Scan Might Find",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 331.6,
+      "segmentCount": 49,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-23/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-23/fr/episode.json"
+    },
+    {
+      "id": "2026-12-23_es",
+      "date": "2026-12-23",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "The Question I Almost Forgot to Ask",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 347.8,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-23/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-23/es/episode.json"
+    },
+    {
+      "id": "2026-12-23_el",
+      "date": "2026-12-23",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Prone Now or Wait?",
+      "format": "dialogue",
+      "register": "informal",
+      "durationSec": 314.8,
+      "segmentCount": 49,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-23/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-23/el/episode.json"
+    },
+    {
+      "id": "2026-12-23_zh",
+      "date": "2026-12-23",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "In the evening, the older brother and older sister cook at home.",
+      "format": "Casual Dialogue",
+      "register": "",
+      "durationSec": 343.4,
+      "segmentCount": 161,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-23/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-23/zh/episode.json"
+    },
+    {
       "id": "2026-12-22_fr",
       "date": "2026-12-22",
       "lang": "fr",
