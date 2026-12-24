@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2026-12-24_fr",
+      "date": "2026-12-24",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Thirty Seconds Before You Start",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 279.9,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-24/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-24/fr/episode.json"
+    },
+    {
+      "id": "2026-12-24_es",
+      "date": "2026-12-24",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "What Counts as a Bed?",
+      "format": "dialogue",
+      "register": "informal",
+      "durationSec": 314.2,
+      "segmentCount": 49,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-24/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-24/es/episode.json"
+    },
+    {
+      "id": "2026-12-24_el",
+      "date": "2026-12-24",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Before the ICU Calls at Midnight",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 382.1,
+      "segmentCount": 43,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-24/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-24/el/episode.json"
+    },
+    {
+      "id": "2026-12-24_zh",
+      "date": "2026-12-24",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "What way should we use to care for our family?",
+      "format": "Opinion Piece",
+      "register": "",
+      "durationSec": 297.5,
+      "segmentCount": 110,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-24/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-24/zh/episode.json"
+    },
+    {
       "id": "2026-12-23_fr",
       "date": "2026-12-23",
       "lang": "fr",
@@ -727,19 +779,6 @@
       "segmentCount": 119,
       "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-10/zh/episode.mp3",
       "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-10/zh/episode.json"
-    },
-    {
-      "id": "2026-12-09_zh",
-      "date": "2026-12-09",
-      "lang": "zh",
-      "langName": "Mandarin Chinese",
-      "title": "Half an hour of running, or another hour of sitting?",
-      "format": "Opinion Piece",
-      "register": "",
-      "durationSec": 289.0,
-      "segmentCount": 107,
-      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-09/zh/episode.mp3",
-      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-09/zh/episode.json"
     }
   ]
 }
