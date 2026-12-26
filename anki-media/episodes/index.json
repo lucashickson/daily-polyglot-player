@@ -1,6 +1,45 @@
 {
   "episodes": [
     {
+      "id": "2026-12-26_fr",
+      "date": "2026-12-26",
+      "lang": "fr",
+      "langName": "French",
+      "title": "Clinical AI Cannot Assume Clinical Responsibility",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 178.1,
+      "segmentCount": 23,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-26/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-26/fr/episode.json"
+    },
+    {
+      "id": "2026-12-26_es",
+      "date": "2026-12-26",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "A Biologic for Severe Asthma",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 179.2,
+      "segmentCount": 25,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-26/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-26/es/episode.json"
+    },
+    {
+      "id": "2026-12-26_el",
+      "date": "2026-12-26",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Why I Love Saying I Don’t Know",
+      "format": "opinion",
+      "register": "informal",
+      "durationSec": 168.3,
+      "segmentCount": 23,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-26/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-26/el/episode.json"
+    },
+    {
       "id": "2026-12-25_fr",
       "date": "2026-12-25",
       "lang": "fr",
@@ -727,58 +766,6 @@
       "segmentCount": 111,
       "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-12/zh/episode.mp3",
       "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-12/zh/episode.json"
-    },
-    {
-      "id": "2026-12-11_fr",
-      "date": "2026-12-11",
-      "lang": "fr",
-      "langName": "French",
-      "title": "Stranded at Charles de Gaulle",
-      "format": "dialogue",
-      "register": "formal",
-      "durationSec": 336.8,
-      "segmentCount": 49,
-      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/fr/episode.mp3",
-      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/fr/episode.json"
-    },
-    {
-      "id": "2026-12-11_es",
-      "date": "2026-12-11",
-      "lang": "es",
-      "langName": "Mexican Spanish",
-      "title": "The Quiet Rebellion of Fixing Things",
-      "format": "opinion",
-      "register": "informal",
-      "durationSec": 319.6,
-      "segmentCount": 43,
-      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/es/episode.mp3",
-      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/es/episode.json"
-    },
-    {
-      "id": "2026-12-11_el",
-      "date": "2026-12-11",
-      "lang": "el",
-      "langName": "Modern Greek",
-      "title": "Coffee After the Shake-Up",
-      "format": "dialogue",
-      "register": "informal",
-      "durationSec": 362.8,
-      "segmentCount": 51,
-      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/el/episode.mp3",
-      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/el/episode.json"
-    },
-    {
-      "id": "2026-12-11_zh",
-      "date": "2026-12-11",
-      "lang": "zh",
-      "langName": "Mandarin Chinese",
-      "title": "A mother and her child talk at home about cooking.",
-      "format": "Casual Dialogue",
-      "register": "",
-      "durationSec": 327.4,
-      "segmentCount": 128,
-      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/zh/episode.mp3",
-      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-11/zh/episode.json"
     }
   ]
 }
