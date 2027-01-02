@@ -8,7 +8,7 @@
       "title": "A Coffee Before Rounds",
       "format": "dialogue",
       "register": "informal",
-      "durationSec": 155.0,
+      "durationSec": 155.3,
       "segmentCount": 26,
       "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/fr/episode.mp3",
       "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/fr/episode.json"
@@ -21,7 +21,7 @@
       "title": "Beyond Another Steroid Burst",
       "format": "dialogue",
       "register": "formal",
-      "durationSec": 212.2,
+      "durationSec": 213.0,
       "segmentCount": 26,
       "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/el/episode.mp3",
       "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/el/episode.json"
@@ -47,7 +47,7 @@
       "title": "When a family eats together, should they be looking at their phones?",
       "format": "Opinion Piece",
       "register": "",
-      "durationSec": 317.4,
+      "durationSec": 317.6,
       "segmentCount": 104,
       "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/zh/episode.mp3",
       "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/zh/episode.json"
@@ -780,5 +780,6 @@
       "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/zh/episode.mp3",
       "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/zh/episode.json"
     }
-  ]
+  ],
+  "updatedAt": "2027-01-02T00:29:16.672544-06:00"
 }
