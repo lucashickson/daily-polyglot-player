@@ -1,6 +1,58 @@
 {
   "episodes": [
     {
+      "id": "2027-01-02_fr",
+      "date": "2027-01-02",
+      "lang": "fr",
+      "langName": "French",
+      "title": "A Coffee Before Rounds",
+      "format": "dialogue",
+      "register": "informal",
+      "durationSec": 155.0,
+      "segmentCount": 26,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/fr/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/fr/episode.json"
+    },
+    {
+      "id": "2027-01-02_el",
+      "date": "2027-01-02",
+      "lang": "el",
+      "langName": "Modern Greek",
+      "title": "Beyond Another Steroid Burst",
+      "format": "dialogue",
+      "register": "formal",
+      "durationSec": 212.2,
+      "segmentCount": 26,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/el/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/el/episode.json"
+    },
+    {
+      "id": "2027-01-02_es",
+      "date": "2027-01-02",
+      "lang": "es",
+      "langName": "Mexican Spanish",
+      "title": "Clinical AI Cannot Own the Decision",
+      "format": "opinion",
+      "register": "formal",
+      "durationSec": 214.4,
+      "segmentCount": 23,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/es/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/es/episode.json"
+    },
+    {
+      "id": "2027-01-02_zh",
+      "date": "2027-01-02",
+      "lang": "zh",
+      "langName": "Mandarin Chinese",
+      "title": "When a family eats together, should they be looking at their phones?",
+      "format": "Opinion Piece",
+      "register": "",
+      "durationSec": 317.4,
+      "segmentCount": 104,
+      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/zh/episode.mp3",
+      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2027-01-02/zh/episode.json"
+    },
+    {
       "id": "2027-01-01_fr",
       "date": "2027-01-01",
       "lang": "fr",
@@ -727,59 +779,6 @@
       "segmentCount": 115,
       "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/zh/episode.mp3",
       "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-19/zh/episode.json"
-    },
-    {
-      "id": "2026-12-18_fr",
-      "date": "2026-12-18",
-      "lang": "fr",
-      "langName": "French",
-      "title": "Canceling Should Be as Easy as Joining",
-      "format": "opinion",
-      "register": "formal",
-      "durationSec": 302.7,
-      "segmentCount": 43,
-      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/fr/episode.mp3",
-      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/fr/episode.json"
-    },
-    {
-      "id": "2026-12-18_el",
-      "date": "2026-12-18",
-      "lang": "el",
-      "langName": "Modern Greek",
-      "title": "In Defense of Page-Turners",
-      "format": "opinion",
-      "register": "informal",
-      "durationSec": 305.8,
-      "segmentCount": 43,
-      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/el/episode.mp3",
-      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/el/episode.json"
-    },
-    {
-      "id": "2026-12-18_es",
-      "date": "2026-12-18",
-      "lang": "es",
-      "langName": "Mexican Spanish",
-      "title": "Before the Paint Dries",
-      "format": "dialogue",
-      "register": "formal",
-      "durationSec": 323.2,
-      "segmentCount": 49,
-      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/es/episode.mp3",
-      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/es/episode.json"
-    },
-    {
-      "id": "2026-12-18_zh",
-      "date": "2026-12-18",
-      "lang": "zh",
-      "langName": "Mandarin Chinese",
-      "title": "A little movement every day, or one exhausting weekend session?",
-      "format": "Opinion Piece",
-      "register": "",
-      "durationSec": 312.6,
-      "segmentCount": 119,
-      "audioUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/zh/episode.mp3",
-      "jsonUrl": "https://lucashickson.github.io/daily-polyglot-player/anki-media/episodes/2026-12-18/zh/episode.json"
     }
-  ],
-  "updatedAt": "2027-01-01T11:07:20.394334-06:00"
+  ]
 }
